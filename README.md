@@ -1,2 +1,0 @@
-# gangoli
-websites
